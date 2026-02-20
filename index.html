@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Нашествие с Востока | Индивидуальный проект</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Montserrat', sans-serif;
+            background: #f5f7fa;
+            color: #333;
+            line-height: 1.6;
+        }
+
+        header {
+            background: linear-gradient(135deg, #1e3c72, #2a5298);
+            color: white;
+            padding: 80px 20px;
+            text-align: center;
+        }
+
+        header h1 {
+            font-size: 42px;
+            margin-bottom: 20px;
+        }
+
+        header p {
+            font-size: 18px;
+            opacity: 0.9;
+        }
+
+        nav {
+            background: #111;
+            padding: 15px;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 15px;
+            font-weight: 500;
+            transition: 0.3s;
+        }
+
+        nav a:hover {
+            color: #4da3ff;
+        }
+
+        section {
+            max-width: 1100px;
+            margin: 40px auto;
+            padding: 40px;
+            background: white;
+            border-radius: 12px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+        }
+
+        section h2 {
+            margin-bottom: 20px;
+            color: #1e3c72;
+        }
+
+        .card {
+            background: #f0f4ff;
+            padding: 20px;
+            border-left: 5px solid #2a5298;
+            margin: 20px 0;
+            border-radius: 8px;
+        }
+
+        ul {
+            margin-left: 20px;
+            margin-top: 10px;
+        }
+
+        .stats {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 20px;
+            margin-top: 20px;
+        }
+
+        .stat-box {
+            background: #2a5298;
+            color: white;
+            padding: 25px;
+            text-align: center;
+            border-radius: 10px;
+            font-size: 18px;
+        }
+
+        .stat-box strong {
+            display: block;
+            font-size: 28px;
+            margin-bottom: 10px;
+        }
+
+        footer {
+            background: #111;
+            color: white;
+            text-align: center;
+            padding: 30px;
+            margin-top: 40px;
+        }
+
+        @media (max-width: 768px) {
+            header h1 {
+                font-size: 28px;
+            }
+
+            section {
+                padding: 25px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Нашествие с Востока</h1>
+    <p>Влияние татаро-монгольского ига на развитие Руси</p>
+    <p>Индивидуальный проект | Меньшиков Дмитрий | 10 «А» класс | 2026</p>
+</header>
+
+<nav>
+    <a href="#about">О проекте</a>
+    <a href="#invasion">Нашествие</a>
+    <a href="#politics">Политика</a>
+    <a href="#economy">Экономика</a>
+    <a href="#culture">Культура</a>
+    <a href="#practice">Практика</a>
+    <a href="#conclusion">Выводы</a>
+</nav>
+
+<section id="about">
+    <h2>О проекте</h2>
+    <p><strong>Цель:</strong> проанализировать влияние татаро-монгольского ига на политическое, экономическое и культурное развитие Руси.</p>
+    <p><strong>Гипотеза:</strong> ордынское владычество, несмотря на разрушения, способствовало централизации власти и возвышению Москвы.</p>
+</section>
+
+<section id="invasion">
+    <h2>Монгольское нашествие (1237–1240)</h2>
+    <div class="card">
+        Основные причины успеха монголов:
+        <ul>
+            <li>Высокая мобильность армии</li>
+            <li>Тактика ложного отступления</li>
+            <li>Использование осадных машин</li>
+            <li>Политическая раздробленность Руси</li>
+        </ul>
+    </div>
+    <p>В результате были разрушены крупнейшие города, включая Владимир и Киев.</p>
+</section>
+
+<section id="politics">
+    <h2>Политические изменения</h2>
+    <p>Князья получали ярлык на княжение от хана. Началась борьба за лидерство между Москвой и Тверью.</p>
+    <p>Москва получила право сбора ордынской дани, что стало основой её возвышения.</p>
+</section>
+
+<section id="economy">
+    <h2>Экономические последствия</h2>
+    <ul>
+        <li>Разрушение ремесленных центров</li>
+        <li>Введение ордынской дани</li>
+        <li>Переписи населения</li>
+        <li>Формирование фискальной системы</li>
+    </ul>
+</section>
+
+<section id="culture">
+    <h2>Культурно-социальные последствия</h2>
+    <p>Усилилась роль православной церкви как центра национального единства.</p>
+    <p>Сформировались предпосылки будущего объединения Руси.</p>
+</section>
+
+<section id="practice">
+    <h2>Практическая часть (опрос 13 человек)</h2>
+    <div class="stats">
+        <div class="stat-box">
+            <strong>76,9%</strong>
+            считают, что без ига Русь развивалась бы быстрее
+        </div>
+        <div class="stat-box">
+            <strong>84,6%</strong>
+            поддерживают политику Александра Невского
+        </div>
+        <div class="stat-box">
+            <strong>92,3%</strong>
+            считают, что иго повлияло на формирование «стойкости»
+        </div>
+    </div>
+</section>
+
+<section id="conclusion">
+    <h2>Заключение</h2>
+    <p>Татаро-монгольское иго стало трагическим, но значимым этапом истории. Оно нанесло огромный урон, но одновременно способствовало формированию централизованного государства и возвышению Москвы.</p>
+</section>
+
+<footer>
+    © 2026 | Индивидуальный проект | Лингвистическая гимназия г. Кирова
+</footer>
+
+</body>
+</html>
